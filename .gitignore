@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and outputs
+*.log
+task_outputs/
+
+# Local scratchpads and experiments
+workout/
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/

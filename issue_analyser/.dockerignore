@@ -1,0 +1,13 @@
+# Exclude entire folders
+task_outputs/
+dummy_logs/
+workout/
+__pycache__/
+.venv/
+.git/
+
+# Exclude specific file types
+*.log
+*.tmp
+*.md
+*.ipynb
